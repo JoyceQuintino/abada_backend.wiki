@@ -2,6 +2,15 @@
 
 As principais rotas de nossa API estão definidas abaixo, divididas pelo tipo de operação realizada, como por exemplo as rotas de chaveamento, são rotas relacionadas a parte de chaveamento e geração de partidas.
 
+## Sumário
+1. [Competidores](#Competidores)
+2. [Chaveamento](#Chaveamento)
+3. [Avaliação](#Avaliação)
+4. [Inserção](#Inserção)
+5. [Jogo](#Jogo)
+6. [Jurado](#Jurado)
+7. [Pontuacao](#Pontuacao)
+
 ## Competidores
 ### GET /competidores/get_all
 ## Chaveamento
